@@ -1,0 +1,2039 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Página de ejemplo sobre perros</title>
+  <style>
+    body{font-family: system-ui, sans-serif; line-height:1.5; padding:0; margin:0; color:#111; background:#f4f4f9}
+    header{padding:20px; text-align:center; background:#003366; color:white}
+    header h1{margin:0; font-size:1.8rem}
+    header p{margin:6px 0 0; font-size:1rem; color:#e0e0e0}
+    
+    nav{background:#00509e; display:flex; flex-wrap:wrap; justify-content:center; gap:20px; padding:12px 0}
+    nav a{color:white; text-decoration:none; font-weight:bold; transition:0.3s}
+    nav a:hover{color:#ffd700}
+
+    section{margin:20px auto; padding:14px; border-radius:10px; background:#fafafa; box-shadow:0 2px 6px rgba(0,0,0,0.05); max-width:1000px}
+    pre{background:#111; color:#0f0; padding:12px; overflow:auto; border-radius:6px}
+    .example{border-left:4px solid #2b8; padding:10px; background:#fff; margin:10px 0}
+
+    /* Estilos para ejercicios CSS */
+    .selector-ejemplo p{color:darkblue}
+    .texto-fuente{font-size:1.4rem; font-style:italic; color:#663399}
+    .tipografia-externa{font-family:'Courier New', monospace; color:#006600}
+    .caja{border:2px solid #333; padding:10px; margin:10px; background:#eaf7ff}
+    .relleno-margen{border:2px solid green; margin:20px; padding:25px; background:#f9fff0}
+    .bordes-ejemplo{border:4px dashed brown; padding:10px}
+    .box-sizing{box-sizing:border-box; width:200px; padding:20px; border:5px solid red; background:#ffe}
+    .color-fondo{background:#ffe4b5; padding:10px}
+    .unidad-px{font-size:16px; color:#444}
+    .unidad-em{font-size:2em; color:#0077b6}
+    .unidad-rem{font-size:1.5rem; color:#d62828}
+    .gradiente{background:linear-gradient(to right, #ffcc00, #ff6600); color:white; padding:15px; border-radius:8px; text-shadow:1px 1px 3px black}
+  </style>
+</head>
+<body>
+  <!-- ================================== -->
+  <!-- PRIMERA PARTE: TU CÓDIGO BASE -->
+  <!-- ================================== -->
+  <header>
+    <h1>Mundo perruno</h1>
+    <p>Hecho por: Sanchez Ramos Fernando &nbsp; | &nbsp; Jose Manuel Montes Castillo</p>
+  </header>
+
+<section id="estructura-etiqueta"> <h2>1. Estructura de una etiqueta</h2> <p>Ejemplo con un párrafo sobre perros:</p> <div class="example"> <pre>&lt;p&gt;El perro es un compañero leal&lt;/p&gt;</pre> <p><strong>Resultado:</strong></p> <p>El perro es un compañero leal</p> </div> </section> <section id="estructura-pagina"> <h2>2. Estructura de una página WEB</h2> <p>Así se vería una página sobre perros:</p> <div class="example"> <pre>&lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="utf-8"&gt; &lt;title&gt;Perros&lt;/title&gt; &lt;/head&gt; &lt;body&gt; &lt;h1&gt;Perros&lt;/h1&gt; &lt;p&gt;Información sobre razas&lt;/p&gt; &lt;/body&gt; &lt;/html&gt;</pre> </div> </section> <section id="parrafos-encabezados"> <h2>3. Párrafos y encabezados</h2> <h1>Razas de perros</h1> <h2>Perros pequeños</h2> <p>Los chihuahuas y los pomeranias son ejemplos de perros pequeños.</p> <h2>Perros grandes</h2> <p>Los san bernardo y los gran danés son razas gigantes muy conocidas.</p> </section> <section id="listas"> <h2>4. Listas</h2> <p>Ejemplo de lista de razas:</p> <div class="example"> <ul> <li>Labrador Retriever</li> <li>Bulldog Francés</li> <li>Pastor Alemán</li> </ul> <ol> <li>Chihuahua</li> <li>Pomerania</li> <li>Yorkshire Terrier</li> </ol> </div> </section> <section id="enlaces"> <h2>5. Enlaces (Básico)</h2> <p>Ejemplo de enlaces sobre perros:</p> <div class="example"> <a href="https://es.wikipedia.org/wiki/Perro" target="_blank">Más sobre perros en Wikipedia</a><br> <a href="#parrafos-encabezados">Ir a Razas de perros (ancla)</a> </div> </section>
+
+  <section id="imagenes-rutas">
+    <h2>6. Imágenes y Rutas</h2>
+    <p>Imagen de un perro:</p>
+    <img class="img-sample"
+       src="https://static.wikia.nocookie.net/reinoanimalia/images/2/21/Pug.png/revision/latest?cb=20200815234311&path-prefix=es"
+       alt="Perro raza Pug">
+    <pre>&lt;img src="URL" alt="Perro raza Pug"&gt;</pre>
+  </section>
+
+  <section id="formularios">
+    <h2>7. Formularios</h2>
+    <p>Formulario de preferencias de perros:</p>
+    <div class="example">
+      <form id="demoForm">
+        <label for="nombre">Tu nombre:</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Escribe tu nombre" required>
+
+        <label for="raza">Raza favorita:</label>
+        <input id="raza" name="raza" type="text" placeholder="Ej. Labrador" required>
+
+        <label for="tamano">Prefieres:</label>
+        <select id="tamano" name="tamano">
+          <option value="pequeno">Perros pequeños</option>
+          <option value="grande">Perros grandes</option>
+        </select>
+
+        <div style="margin-top:10px">
+          <button type="submit">Enviar</button>
+        </div>
+      </form>
+
+      <div id="resultado" style="margin-top:12px; background:#fff; padding:10px; border-radius:6px; border:1px dashed #ccc"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p></p>
+  </footer>
+
+  <script>
+    document.getElementById('demoForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value;
+      const raza = document.getElementById('raza').value;
+      const tamano = document.getElementById('tamano').value;
+      document.getElementById('resultado').innerHTML =
+        '<strong>Preferencias recibidas:</strong><br>'+
+        'Nombre: ' + nombre + '<br>'+
+        'Raza favorita: ' + raza + '<br>'+
+        'Prefiere: ' + tamano;
+    });
+  </script>
+
+
+  <!-- ================================== -->
+  <!-- SEGUNDA PARTE: SOLO TÍTULOS HTML y CSS -->
+  <!-- ================================== -->
+  <section id="html-basico">
+    <h2>HTML Básico</h2>
+    <p>Ejemplos aplicados al tema de perros.</p>
+  </section>
+
+  <section id="css-basico">
+    <h2>CSS Básico</h2>
+
+    <h3>1. Introducción a CSS</h3>
+    <div class="example">
+      <pre>p { color: blue; }</pre>
+      <p style="color:blue">El perro es nuestro mejor amigo.</p>
+    </div>
+
+    <h3>2. Selectores (Básico)</h3>
+    <div class="example selector-ejemplo">
+      <pre>p { color: darkblue; }</pre>
+      <p>Este párrafo describe a un Labrador.</p>
+      <p>Este otro describe a un Chihuahua.</p>
+    </div>
+
+    <h3>3. Propiedades de texto y fuente</h3>
+    <div class="example">
+      <pre>p { font-size: 1.4rem; font-style: italic; }</pre>
+      <p class="texto-fuente">Los perros siempre alegran el día.</p>
+    </div>
+
+    <h3>4. Tipografías externas</h3>
+    <div class="example">
+      <pre>font-family: 'Courier New', monospace;</pre>
+      <p class="tipografia-externa">Texto con tipografía distinta: “El pug es muy simpático”.</p>
+    </div>
+
+    <!-- 5. Modelo de Caja (Box Model) -->
+<h2>5. Modelo de Caja (Box Model)</h2>
+
+<div style="width: 320px; 
+            border: 5px solid #333; 
+            padding: 20px; 
+            margin: 30px auto; 
+            background-color: #f0f0f0; 
+            text-align: center; 
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+
+    <p style="margin-bottom: 10px;">Este es un ejemplo del modelo de caja:</p>
+
+    <img src="https://www.hola.com/horizon/square/2ba9dcaea342-husky-t.jpg?im=Resize=(960),type=downsize" 
+         alt="Husky en Box Model" 
+         width="250" 
+         style="border-radius: 10px;">
+
+    
+<p style="margin-top: 10px;">Contenido dentro de padding, borde y margen.</p>
+</div>
+
+<!-- 6. Relleno y Margen -->
+<h3>6. Relleno y Margen</h3>
+<div class="example relleno-margen" style="text-align:center;">
+  <p><strong>Ejemplo con padding y margin alrededor:</strong></p>
+  
+  <img src="https://www.webconsultas.com/sites/default/files/styles/wch_image_schema/public/media/0d/temas/caracteristicas-perro-labrador.jpg" 
+       alt="Perro Labrador" 
+       width="300" 
+       style="border-radius:12px; margin-top:10px;">
+       
+  <p>La caja tiene espacio interior (padding) y exterior (margin).</p>
+</div>
+
+
+
+   <!-- 7. Bordes -->
+<h3>7. Bordes</h3>
+<div class="example bordes-ejemplo" style="text-align:center; border:6px dashed brown; border-radius:15px; padding:15px; background:#fff7e6;">
+  <p><strong>Ejemplo con un borde alrededor:</strong></p>
+  
+  <img src="https://thumbs.dreamstime.com/b/perro-salchicha-corriendo-en-la-calle-marr%C3%B3n-toda-velocidad-279458983.jpg" 
+       alt="Perro Salchicha Corriendo" 
+       width="320" 
+       style="border-radius:10px; margin-top:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+       
+  <p>Este borde punteado representa la huella visual de un contorno.</p>
+</div>
+
+
+    <!-- 8. Tamaño de caja (box-sizing) -->
+<h3>8. Tamaño de caja (box-sizing)</h3>
+<div class="example" style="text-align:center;">
+  <div style="box-sizing:border-box; width:200px; padding:20px; border:5px solid red; background:#ffe; margin:0 auto; border-radius:12px;">
+    
+    <img src="https://i.pinimg.com/236x/4a/3f/01/4a3f019d1506fa7b7073bb30864fc9bc.jpg" 
+         alt="Perrito en caja" 
+         width="150" 
+         style="border-radius:10px;">
+         
+    <p style="margin-top:10px;">Caja con <code>width=200px</code> incluyendo padding y borde.</p>
+  </div>
+</div>
+
+
+   <h3>9. Colores</h3>
+<div class="example color-fondo" style="
+    background-image: url('https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvgc55oqyCgDe0etT2gGO0-TVO4aTJJo2ZCMXSIjb48AjGSchKAsofP_ExwitaeDfhSMU85Zongk3oLNBfgnFhLaG8qBKDF2IAA6hq3Q');
+    background-size: cover;
+    background-position: center;
+    color: white; 
+    padding: 20px;
+">
+ 
+</div>
+
+
+   <h3>10. Unidades</h3>
+<div class="example">
+  <p class="unidad-px" style="font-size:16px; color: #A0522D;">Texto en 16px (Labrador)</p>
+  <p class="unidad-em" style="font-size:2em; color: #FFD700;">Texto en 2em (Chihuahua)</p>
+  <p class="unidad-rem" style="font-size:1.5rem; color: #808080;">Texto en 1.5rem (Pastor Alemán)</p>
+  <p class="unidad-px" style="font-size:20px; font-weight:bold; color:#FF6347;">Texto en 20px (Golden Retriever)</p>
+  <p class="unidad-em" style="font-size:1.8em; font-style:italic; color:#4682B4;">Texto en 1.8em (Bulldog)</p>
+  <p class="unidad-rem" style="font-size:1rem; text-decoration: underline; color:#32CD32;">Texto en 1rem (Beagle)</p>
+</div>
+
+
+ <h3>11. Fondos, Gradientes y Sombras</h3>
+<div class="example gradiente" style="
+    background-image: linear-gradient(rgba(255,140,0,0.4), rgba(255,69,0,0.4)),
+                      url('https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvgc55oqyCgDe0etT2gGO0-TVO4aTJJo2ZCMXSIjb48AjGSchKAsofP_ExwitaeDfhSMU85Zongk3oLNBfgnFhLaG8qBKDF2IAA6hq3Q');
+    background-size: cover;
+    background-position: center 60%;
+    color: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+">
+  Fondo degradado como un atardecer paseando al perro 🐕
+</div>
+
+
+
+  <footer>
+    <p>Ejemplo de página de práctica en HTML + CSS hablando sobre perros 🐶</p>
+  </footer>
+</body>
+</html>
+
+<!-- ================================== -->
+<!-- HTML AVANZADO - "DOG QUEST" 🐾 -->
+<!-- ================================== -->
+<section id="html-avanzado">
+  <h2>HTML Avanzado - Dog Quest 🐾</h2>
+  <p>Ejemplos de etiquetas HTML aplicadas a un mini juego educativo sobre perros.</p>
+
+  <!-- 1. Metatags, Comentarios e Iconos -->
+  <h3>1. Metatags, Comentarios e Iconos</h3>
+  <p>Antes de iniciar el juego, definimos los metadatos de la página:</p>
+  <div class="example">
+    <pre>&lt;meta name="description" content="Dog Quest - Aprende y juega con razas de perros"&gt;
+&lt;meta name="keywords" content="perros, razas, juego, quiz"&gt;
+&lt;!-- Comentario: Esta página es parte del juego Dog Quest --&gt;
+&lt;link rel="icon" href="huella.ico"&gt;</pre>
+  </div>
+
+  <!-- 2. Textarea y Labels -->
+  <h3>2. Textarea y Labels</h3>
+  <p>Comparte qué tipo de perro crees que serías 🐕:</p>
+  <div class="example">
+    <label for="comentario">Escribe tu respuesta:</label><br>
+    <textarea id="comentario" name="comentario" rows="4" cols="50" placeholder="Creo que sería un border collie porque soy muy activo..."></textarea>
+  </div>
+
+  <!-- 3. Select, Datalist y Option -->
+  <h3>3. Select, Datalist y Option</h3>
+  <p>Elige tu raza de perro favorita para el juego:</p>
+  <div class="example">
+    <label for="perro-favorito">Selecciona tu perro:</label>
+    <select id="perro-favorito">
+      <option value="husky">Husky Siberiano</option>
+      <option value="golden">Golden Retriever</option>
+      <option value="border-collie">Border Collie</option>
+    </select>
+
+    <br><br>
+    <label for="otras-razas">O escribe una raza secreta 🕵️‍♂️:</label>
+    <input list="razas" id="otras-razas" placeholder="Ejemplo: Akita, Dálmata...">
+    <datalist id="razas">
+      <option value="Akita">
+      <option value="Corgi">
+      <option value="Samoyedo">
+    </datalist>
+  </div>
+
+  <!-- 4. Fieldset y Legend -->
+  <h3>4. Fieldset y Legend</h3>
+  <p>Selecciona tus preferencias para tu compañero canino:</p>
+  <div class="example">
+    <fieldset>
+      <legend>Características del perro ideal 🦴</legend>
+      <label><input type="checkbox" name="perro_tipo" value="inteligente"> Inteligente</label><br>
+      <label><input type="checkbox" name="perro_tipo" value="guardian"> Guardián</label><br>
+      <label><input type="checkbox" name="perro_tipo" value="jugueton"> Juguetón</label>
+    </fieldset>
+  </div>
+
+  <!-- 5. Details y Summary -->
+  <h3>5. Details y Summary</h3>
+  <p>Descubre más sobre una raza dentro del juego:</p>
+  <div class="example">
+    <details>
+      <summary>🐶 Ver ficha del Golden Retriever</summary>
+      <div style="display: flex; align-items: flex-start; gap: 15px; margin-top: 10px;">
+        <img src="https://cdn.pixabay.com/photo/2016/03/27/19/31/golden-retriever-1282259_1280.jpg" 
+             alt="Golden Retriever" 
+             style="width:200px; height:auto; border-radius:8px;">
+        <p>
+          Raza amigable, leal y cariñosa. Perfecta para familias y actividades al aire libre.  
+          Le encanta nadar, correr y jugar con niños. Aprende rápido y siempre está dispuesto a ayudar.  
+          🐾 En el juego Dog Quest, esta raza tiene la habilidad especial de “recoger objetos”.
+        </p>
+      </div>
+    </details>
+  </div>
+
+  <!-- 6. Enlaces Avanzados -->
+  <h3>6. Enlaces Avanzados</h3>
+  <p>Explora más niveles y datos de perros:</p>
+  <div class="example">
+    <a href="https://es.wikipedia.org/wiki/Golden_Retriever" target="_blank" rel="noopener noreferrer" title="Saber más">Nivel 2: Aprende sobre el Golden Retriever</a>
+  </div>
+
+  <!-- 7. Tablas -->
+  <h3>7. Tablas</h3>
+  <p>Tabla de puntuaciones del juego 🏆:</p>
+  <div class="example">
+    <table border="1" cellpadding="5" cellspacing="0">
+      <caption>Puntajes de jugadores</caption>
+      <tr>
+        <th>Jugador</th>
+        <th>Raza Elegida</th>
+        <th>Puntaje</th>
+      </tr>
+      <tr>
+        <td>Carla</td>
+        <td>Husky</td>
+        <td>1200</td>
+      </tr>
+      <tr>
+        <td>Fernando</td>
+        <td>Golden Retriever</td>
+        <td>980</td>
+      </tr>
+      <tr>
+        <td>Lince</td>
+        <td>Corgi</td>
+        <td>870</td>
+      </tr>
+    </table>
+  </div>
+</section>
+<!-- ================================== -->
+<!-- 8. Video -->
+<!-- ================================== -->
+<h3>8. Video</h3>
+<div class="example" style="text-align:center;">
+  <p>Video de perros desde YouTube (silenciado y responsivo):</p>
+  
+  <div class="video-container" style="max-width:600px; margin:0 auto;">
+    <iframe src="https://www.youtube.com/embed/2cGp7__bNZ8?autoplay=0&mute=1" 
+            title="Video de perros" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen
+            style="width:100%; height:315px; border-radius:10px;"></iframe>
+  </div>
+</div>
+
+<style>
+  .video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+  }
+
+  .video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+</style>
+
+
+  <!-- 9. Lazy Loading -->
+  <h3>9. Lazy Loading</h3>
+  <p>Cargar imágenes solo cuando son visibles:</p>
+  <img src="https://www.hola.com/horizon/square/2ba9dcaea342-husky-t.jpg" loading="lazy" alt="Husky perezoso">
+
+<h3>10. HTML Obsoleto</h3>
+<div class="example" style="text-align:center; background:#fff3e6; padding:15px; border-radius:10px;">
+  <p>Evitar etiquetas antiguas como <code>&lt;font&gt;</code> o <code>&lt;center&gt;</code>.</p>
+  <p style="font-family: Arial; color:red; text-align:center;">¡Ejemplo antiguo: “El Bulldog es simpático” con &lt;font&gt; y &lt;center&gt;!</p>
+  <p>Usa CSS moderno en lugar de estas etiquetas.</p>
+</div>
+
+
+ <h3>11. HTML Semántico</h3>
+<div class="example" style="background:#e6f7ff; padding:15px; border-radius:10px;">
+  <article>
+    <header>
+      <h4>Artículo sobre Labrador</h4>
+    </header>
+    <p>El Labrador Retriever es amigable y muy activo.</p>
+    <footer>Publicado por: Mundo Perruno</footer>
+  </article>
+
+  <section>
+    <h4>Sección sobre cuidados</h4>
+    <p>Alimentación, paseos y entrenamiento para perros pequeños y grandes.</p>
+  </section>
+</div>
+
+
+ <h3>12. Accesibilidad WEB</h3>
+<div class="example" style="background:#f0fff0; padding:15px; border-radius:10px;">
+  <p>Algunas buenas prácticas:</p>
+  <ul>
+    <li>Imágenes con <code>alt</code> descriptivo: <img src="https://cdn.aarp.net/content/dam/aarp/home-and-family/family-and-friends/2023/07/1140-woman-walking-dog-esp.png" alt="Perro raza Pug" width="80"></li>
+   
+    <li>Formularios con etiquetas <code>label</code> correctamente asociadas:</li>
+    <pre>&lt;label for="nombre"&gt;Tu nombre:&lt;/label&gt;
+&lt;input id="nombre" name="nombre"&gt;</pre>
+    
+  </ul>
+</div>
+
+<!-- ========================= -->
+<!-- CSS INTERMEDIO (Temática Perros) -->
+<!-- ========================= -->
+
+<section id="selectores-intermedio">
+  <h2>CSS Intermedio: Selectores</h2>
+  <p>Ejemplos de selectores más complejos aplicados a perros:</p>
+  <div class="example">
+    <!-- Selector de clase directa -->
+    <p class="selector-avanzado">Selector de clase directa (Perro destacado)</p>
+    <pre>div > p { color: darkred; }</pre>
+    <p style="color:darkred;">
+      🐶 Labrador Retriever: perro de tamaño mediano a grande, amigable, inteligente y muy leal, ideal para familias. Su pelaje es corto y resistente al agua, con colores negro, amarillo y chocolate.
+    </p>
+
+    <!-- Explicación -->
+    <p><strong>Explicación:</strong> Este selector (<code>div > p</code>) aplica estilos solo a los <code>&lt;p&gt;</code> que son hijos directos de un <code>&lt;div&gt;</code>.</p>
+
+    <!-- Ejemplo adicional: Selector de atributo -->
+    <p class="selector-atributo">Selector por atributo (Raza favorita)</p>
+    <pre>input[type="text"] { border: 2px solid green; }</pre>
+    <input type="text" placeholder="Escribe tu raza favorita de perro">
+    <p>🐕 Este estilo resalta los inputs donde los usuarios pueden escribir su raza favorita.</p>
+  </div>
+</section>
+
+
+<section id="herencia-cascada-especificidad">
+  <h2>CSS Intermedio: Herencia, Cascada y Especificidad</h2>
+  <div class="example">
+    <p>Los estilos CSS se aplican según tres principios importantes:</p>
+    <ul>
+      <li><strong>Herencia:</strong> algunos estilos se transmiten de un elemento padre a sus hijos (por ejemplo, color o fuente).</li>
+      <li><strong>Cascada:</strong> cuando varios estilos aplican al mismo elemento, el último definido en el CSS puede sobrescribir a los anteriores.</li>
+      <li><strong>Especificidad:</strong> los selectores más específicos tienen prioridad sobre los menos específicos.</li>
+    </ul>
+
+    <!-- Ejemplo de herencia y especificidad -->
+    <pre>
+p { color: blue; }        /* Todos los párrafos azules (herencia) */
+#especial { color: red; }  /* Mayor especificidad, este sobrescribe el azul */
+    </pre>
+
+    <p id="especial">
+      🐕 Este párrafo será <span style="color:red;">rojo</span> por mayor especificidad.
+      Ejemplo: Beagle, perro pequeño, activo y muy amigable, ideal para departamentos y familias con niños.
+    </p>
+
+    <!-- Explicación adicional -->
+    <p><strong>Explicación:</strong> Aunque todos los <code>&lt;p&gt;</code> tienen color azul por herencia, el ID <code>#especial</code> es más específico, por lo que su color rojo prevalece. Esto demuestra cómo funciona la <strong>especificidad</strong> en CSS.</p>
+  </div>
+</section>
+
+
+<section id="pseudoclases">
+  <h2>CSS Intermedio: Pseudoclases</h2>
+  <div class="example">
+    <p>Hover sobre el enlace para ver interacción canina:</p>
+    <a href="#" class="pseudo-hover">🐾 Pasa el mouse aquí</a>
+    <pre>a:hover { color: orange; }</pre>
+  </div>
+</section>
+
+<section id="pseudoelementos">
+  <h2>CSS Intermedio: Pseudoelementos</h2>
+  <div class="example">
+    <p class="pseudo-elemento">Decoración antes y después (🐶 🐕)</p>
+    <pre>p::before { content: "🐶 "; }
+p::after { content: " 🐕"; }</pre>
+  </div>
+</section>
+
+<section id="metodologia-bem">
+  <h2>CSS Intermedio: Metodología BEM</h2>
+  <div class="example">
+    <p>BEM mantiene clases claras y organizadas, aplicado a menús de razas:</p>
+    <pre>.menu__item--activo { color: red; }</pre>
+    <p class="menu__item menu__item--activo">🐕 Labrador activo BEM</p>
+  </div>
+</section>
+
+<section id="display">
+  <h2>CSS Intermedio: Display</h2>
+  <div class="example">
+    <div style="display:inline-block; padding:10px; background:#ffd;">🐶 Inline-block</div>
+    <div style="display:block; padding:10px; background:#aaf; margin-top:5px;">🐕 Block</div>
+    <pre>div { display: block | inline-block | inline; }</pre>
+  </div>
+</section>
+
+<section id="modal">
+  <h2>CSS Intermedio: Ventanas Modal</h2>
+  <div class="example" style="text-align:center;">
+    <button id="abrirModal" style="padding:10px 20px; border:none; background:#ff9800; color:white; border-radius:5px; cursor:pointer;">
+      Abrir Modal Golden Retriever 🐾
+    </button>
+
+    <div id="miModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); justify-content:center; align-items:center; z-index:1000;">
+      <div style="background:white; padding:20px; border-radius:12px; max-width:350px; width:90%; text-align:left; box-shadow:0 5px 15px rgba(0,0,0,0.3);">
+        <h3>Golden Retriever 🐕</h3>
+        <ul>
+          <li>Raza muy amigable y sociable.</li>
+          <li>Ideal para familias y niños.</li>
+          <li>Inteligente y fácil de entrenar.</li>
+          <li>Requiere paseos diarios y actividad física.</li>
+          <li>Pelaje dorado, necesita cepillado regular.</li>
+        </ul>
+        <p style="font-style:italic; font-size:0.9rem;">
+          Dato curioso: Los Golden Retrievers se usan en terapias de apoyo emocional por su temperamento calmado.
+        </p>
+        <button id="cerrarModal" style="margin-top:10px; padding:6px 12px; border:none; background:#f44336; color:white; border-radius:5px; cursor:pointer;">
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const abrirModal = document.getElementById('abrirModal');
+  const cerrarModal = document.getElementById('cerrarModal');
+  const modal = document.getElementById('miModal');
+
+  // Inicialmente oculto
+  modal.style.display = 'none';
+
+  // Mostrar modal al hacer clic
+  abrirModal.addEventListener('click', () => {
+    modal.style.display = 'flex';
+  });
+
+  // Cerrar modal al hacer clic en el botón
+  cerrarModal.addEventListener('click', () => {
+    modal.style.display = 'none';
+  });
+
+  // Cerrar modal si se hace clic fuera del contenido
+  modal.addEventListener('click', e => {
+    if(e.target === modal) modal.style.display = 'none';
+  });
+</script>
+
+
+<section id="posicion-fixed-sticky">
+  <h2>CSS Intermedio: Posición Fixed y Sticky</h2>
+  <div class="example" style="position:relative; padding:10px;">
+
+    <!-- Sticky: Se mantiene visible al hacer scroll -->
+    <div style="position:sticky; top:0; background:#ffeb3b; padding:10px; border-radius:6px; text-align:center; font-weight:bold;">
+      🐶 Sticky: "El Chihuahua es una de las razas más pequeñas, muy alerta y leal, ideal para apartamentos."
+    </div>
+
+    <!-- Contenido de ejemplo para hacer scroll -->
+    <div style="height:300px; margin-top:10px; overflow:auto; border:1px solid #ccc; padding:10px;">
+      <p>🐕 Labrador Retriever: Muy amigable, excelente para familias y como perro de terapia. Requiere mucho ejercicio.</p>
+      <p>🐾 Golden Retriever: Inteligente y sociable, sobresale en obediencia y actividades de rescate.</p>
+      <p>🦴 Pastor Alemán: Leal, protector y muy entrenable, común en trabajo policial y de seguridad.</p>
+      <p>🐶 Bulldog Francés: Tranquilo y afectuoso, ideal para espacios pequeños, requiere cuidados respiratorios.</p>
+      <p>🐕 Beagle: Activo y curioso, excelente para familias con niños, necesita estimulación mental y física.</p>
+    </div>
+
+    <!-- Fixed: Se queda en la esquina de la pantalla -->
+    <div style="position:fixed; bottom:15px; right:15px; background:#4caf50; padding:10px; border-radius:50%; color:white; font-weight:bold; text-align:center;">
+      🐕 Fixed: "Golden Retriever siempre visible, símbolo de paciencia y alegría en paseos diarios."
+    </div>
+
+    <pre>CSS usado: 
+position: sticky; top:0;
+position: fixed; bottom:15px; right:15px;</pre>
+  </div>
+</section>
+
+
+<section id="transiciones">
+  <h2>CSS Intermedio: Transiciones</h2>
+  <div class="example" style="text-align:center;">
+
+    <p>Ejemplo de transición: cambiamos color y tamaño del botón al pasar el cursor, y mostramos información sobre Labradores al hacer clic.</p>
+
+    <button id="btnTrans" style="
+      padding:10px 20px; 
+      background:#ff9800; 
+      border:none; 
+      color:white; 
+      border-radius:6px; 
+      font-weight:bold; 
+      transition: all 0.5s;
+      font-size:1rem;
+      cursor:pointer;
+    ">
+      🐶 Ver Datos del Labrador
+    </button>
+
+    <div id="infoTrans" style="margin-top:15px; display:none; text-align:left; max-width:400px; margin-left:auto; margin-right:auto; background:#fff3e6; padding:12px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.2);">
+      <ul>
+        <li>El Labrador Retriever es amigable y sociable.</li>
+        <li>Muy inteligente y fácil de entrenar.</li>
+        <li>Requiere ejercicio diario.</li>
+        <li>Pelaje corto, resistente al agua, colores: negro, amarillo y chocolate.</li>
+        <li>Ideal para familias y trabajo de rescate o terapia.</li>
+      </ul>
+    </div>
+
+    <pre>button { transition: all 0.5s; }</pre>
+
+  </div>
+</section>
+
+<script>
+  const btnTrans = document.getElementById('btnTrans');
+  const infoDiv = document.getElementById('infoTrans');
+
+  // Hover animación
+  btnTrans.addEventListener('mouseenter', e => {
+    e.target.style.background = '#4caf50';
+    e.target.style.transform = 'scale(1.1)';
+    e.target.style.boxShadow = '0 4px 12px rgba(0,0,0,0.3)';
+  });
+  btnTrans.addEventListener('mouseleave', e => {
+    e.target.style.background = '#ff9800';
+    e.target.style.transform = 'scale(1)';
+    e.target.style.boxShadow = 'none';
+  });
+
+  // Click muestra info
+  btnTrans.addEventListener('click', () => {
+    if(infoDiv.style.display === 'none'){
+      infoDiv.style.display = 'block';
+    } else {
+      infoDiv.style.display = 'none';
+    }
+  });
+</script>
+
+
+<section id="flujo-texto">
+  <h2>CSS Intermedio: Control de Flujo de Texto</h2>
+  <div class="example" style="text-align:center;">
+    
+    <p>Ejemplo de <code>text-align</code>, <code>text-transform</code> y <code>line-height</code> aplicados a información sobre perros.</p>
+
+    <div style="width:300px; margin:auto; padding:10px; border:1px solid #333; border-radius:8px; text-align:center; height:60px; overflow:hidden;">
+      <p style="text-align:center; text-transform:uppercase; line-height:1.5;">
+        🐶 Los Labradores y Golden Retrievers son razas amigables e inteligentes.
+      </p>
+    </div>
+
+    <button id="btnFlujo" style="margin-top:10px; padding:8px 16px; border:none; background:#ff9800; color:white; border-radius:5px; cursor:pointer;">
+      Mostrar más información sobre Labradores 🐕
+    </button>
+
+    <div id="infoFlujo" style="display:none; margin-top:10px; text-align:left; max-width:350px; margin-left:auto; margin-right:auto; background:#f0fff0; padding:10px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
+      <ul>
+        <li>Los Labradores son muy sociables y disfrutan de la compañía humana.</li>
+        <li>Perfectos para familias con niños.</li>
+        <li>Inteligentes y fáciles de entrenar.</li>
+        <li>Necesitan paseos diarios y actividades al aire libre.</li>
+        <li>Pelaje corto y resistente al agua, requiere cepillado regular.</li>
+      </ul>
+    </div>
+
+    <pre>text-align | text-transform | line-height;</pre>
+  </div>
+</section>
+
+<script>
+  const btnFlujo = document.getElementById('btnFlujo');
+  const infoFlujo = document.getElementById('infoFlujo');
+
+  btnFlujo.addEventListener('click', () => {
+    infoFlujo.style.display = infoFlujo.style.display === 'none' ? 'block' : 'none';
+  });
+</script>
+
+
+
+<section id="object-fit-position">
+  <h2>CSS Intermedio: Object fit y Object position</h2>
+  <div class="example" style="width:200px; height:150px; border:1px solid #333;">
+    <img src="https://i.pinimg.com/236x/4a/3f/01/4a3f019d1506fa7b7073bb30864fc9bc.jpg" style="width:100%; height:100%; object-fit:cover; object-position:center;" alt="Perrito Object fit">
+    <pre>object-fit: cover | contain; object-position: center | top | bottom;</pre>
+  </div>
+</section>
+
+<section id="outline">
+  <h2>CSS Intermedio: Contorno (Outline)</h2>
+  <div class="example" style="text-align:center;">
+    <p>El contorno (<code>outline</code>) resalta elementos sin afectar el tamaño de la caja.</p>
+
+    <button id="btnOutline" style="outline:3px dashed red; padding:10px; margin-bottom:10px; cursor:pointer;">
+      🐾 Ver información de razas de perros
+    </button>
+
+    <div id="infoOutline" style="display:none; text-align:left; max-width:350px; margin:auto; background:#fff0f5; padding:10px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
+      <ul>
+        <li><strong>Labrador Retriever:</strong> Muy amigable y activo, ideal para familias.</li>
+        <li><strong>Golden Retriever:</strong> Inteligente y calmado, excelente con niños.</li>
+        <li><strong>Chihuahua:</strong> Pequeño, valiente y con mucho carácter.</li>
+        <li><strong>Pastor Alemán:</strong> Protector y altamente entrenable.</li>
+        <li><strong>Bulldog:</strong> Tranquilo, leal y cariñoso.</li>
+      </ul>
+    </div>
+
+    <pre>outline: 3px dashed red;</pre>
+  </div>
+</section>
+
+<script>
+  const btnOutline = document.getElementById('btnOutline');
+  const infoOutline = document.getElementById('infoOutline');
+
+  btnOutline.addEventListener('click', () => {
+    infoOutline.style.display = infoOutline.style.display === 'none' ? 'block' : 'none';
+  });
+</script>
+
+
+<section id="emmet">
+  <h2>CSS Intermedio: Emmet (Material Reusado)</h2>
+  <div class="example" style="text-align:center;">
+    <p>Emmet permite generar HTML rápido. Ejemplo: crear listas de razas de perros:</p>
+    <pre>div>ul>li*5</pre>
+    <button id="btnEmmet" style="padding:8px 16px; background:#ff9800; color:white; border:none; border-radius:5px; cursor:pointer; margin-top:10px;">
+      Generar lista de perros 🐕
+    </button>
+
+    <div id="listaEmmet" style="display:none; text-align:left; max-width:350px; margin:10px auto; background:#f0f8ff; padding:10px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
+      <ul>
+        <li>Labrador Retriever</li>
+        <li>Golden Retriever</li>
+        <li>Chihuahua</li>
+        <li>Pastor Alemán</li>
+        <li>Bulldog</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+  const btnEmmet = document.getElementById('btnEmmet');
+  const listaEmmet = document.getElementById('listaEmmet');
+
+  btnEmmet.addEventListener('click', () => {
+    listaEmmet.style.display = listaEmmet.style.display === 'none' ? 'block' : 'none';
+  });
+</script>
+
+
+<!-- ========================= -->
+<!-- JS MODAL -->
+<!-- ========================= -->
+<script>
+  const modal = document.getElementById('modal');
+  document.getElementById('abrirModal').addEventListener('click', ()=> modal.style.display='flex');
+  document.getElementById('cerrarModal').addEventListener('click', ()=> modal.style.display='none');
+
+  // Botón transición
+  document.querySelector('.btn-transicion').addEventListener('mouseenter', e => e.target.style.background='#0f0');
+  document.querySelector('.btn-transicion').addEventListener('mouseleave', e => e.target.style.background='#f60');
+</script>
+
+
+
+<!-- ========================== -->
+<!-- CSS FLEXBOX -->
+<!-- ========================== -->
+
+<section id="flex-intro">
+  <h2>CSS Flexbox: Introducción</h2>
+  <div class="example" style="text-align:center;">
+    <p>Flexbox facilita la distribución de elementos en filas y columnas. 🐶🐕</p>
+    <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; background:#f9f9f9; padding:10px; border-radius:8px;">
+      <div style="background:#ffe4b5; padding:10px; border-radius:5px;">Labrador</div>
+      <div style="background:#ffcccb; padding:10px; border-radius:5px;">Golden Retriever</div>
+      <div style="background:#d1c4e9; padding:10px; border-radius:5px;">Chihuahua</div>
+      <div style="background:#b2dfdb; padding:10px; border-radius:5px;">Pastor Alemán</div>
+      <div style="background:#fff176; padding:10px; border-radius:5px;">Bulldog</div>
+    </div>
+  </div>
+</section>
+
+<section id="flex-direction-wrap">
+  <h2>Flex Direction, Flex Wrap y Flex Flow</h2>
+  <div class="example" style="text-align:center;">
+    <p>Distribución en fila o columna y control de salto de línea.</p>
+
+    <div style="display:flex; flex-direction:row; flex-wrap:wrap; gap:10px; background:#f0f8ff; padding:10px; border-radius:8px; max-width:400px; margin:auto;">
+      <div style="background:#ffd54f; padding:10px; border-radius:5px;">Labrador</div>
+      <div style="background:#ff8a65; padding:10px; border-radius:5px;">Golden</div>
+      <div style="background:#81c784; padding:10px; border-radius:5px;">Chihuahua</div>
+      <div style="background:#64b5f6; padding:10px; border-radius:5px;">Pastor Alemán</div>
+      <div style="background:#ba68c8; padding:10px; border-radius:5px;">Bulldog</div>
+    </div>
+
+    <pre>flex-direction: row | column; flex-wrap: wrap | nowrap;</pre>
+  </div>
+</section>
+
+<section id="flex-alignment">
+  <h2>Alineación en los ejes</h2>
+  <div class="example">
+    <p>Justifica y alinea elementos de distintas razas de perros en los ejes X y Y.</p>
+
+    <div style="display:flex; justify-content:space-around; align-items:center; height:120px; background:#f0fff0; border-radius:8px;">
+      <div style="background:#ffcccb; padding:10px; border-radius:5px;">Labrador</div>
+      <div style="background:#ffd54f; padding:10px; border-radius:5px;">Golden</div>
+      <div style="background:#81c784; padding:10px; border-radius:5px;">Chihuahua</div>
+    </div>
+
+    <pre>justify-content: space-around; align-items: center;</pre>
+  </div>
+</section>
+
+<section id="flex-order">
+  <h2>Order</h2>
+  <div class="example">
+    <p>Controla el orden visual de las razas de perros:</p>
+    <div style="display:flex; gap:10px; background:#fff0f5; padding:10px; border-radius:8px;">
+      <div style="order:3; background:#ffd54f; padding:10px; border-radius:5px;">Labrador</div>
+      <div style="order:1; background:#ff8a65; padding:10px; border-radius:5px;">Golden</div>
+      <div style="order:2; background:#81c784; padding:10px; border-radius:5px;">Chihuahua</div>
+    </div>
+    <pre>order: número;</pre>
+  </div>
+</section>
+
+<section id="flex-basis-shrink-grow">
+  <h2>Flex Basis, Shrink y Grow</h2>
+  <div class="example">
+    <p>Controla el tamaño de los elementos según el espacio disponible:</p>
+    <div style="display:flex; gap:10px; background:#e0f7fa; padding:10px; border-radius:8px;">
+      <div style="flex:1 1 100px; background:#ffd54f; padding:10px; border-radius:5px;">Labrador</div>
+      <div style="flex:2 1 50px; background:#ff8a65; padding:10px; border-radius:5px;">Golden</div>
+      <div style="flex:1 2 80px; background:#81c784; padding:10px; border-radius:5px;">Chihuahua</div>
+    </div>
+    <pre>flex: grow shrink basis;</pre>
+  </div>
+</section>
+
+<section id="align-self">
+  <h2>Align Self</h2>
+  <div class="example">
+    <p>Controla la alineación individual de cada perro:</p>
+    <div style="display:flex; align-items:flex-start; gap:10px; height:120px; background:#fff8e1; padding:10px; border-radius:8px;">
+      <div style="align-self:flex-end; background:#ffd54f; padding:10px; border-radius:5px;">Labrador</div>
+      <div style="align-self:center; background:#ff8a65; padding:10px; border-radius:5px;">Golden</div>
+      <div style="align-self:flex-start; background:#81c784; padding:10px; border-radius:5px;">Chihuahua</div>
+    </div>
+    <pre>align-self: flex-start | center | flex-end;</pre>
+  </div>
+</section>
+
+<section id="flex-layout">
+  <h2>Layout con Flexbox</h2>
+  <div class="example">
+    <p>Ejemplo de layout completo usando Flexbox con varias razas de perros:</p>
+    <div style="display:flex; flex-wrap:wrap; gap:10px; background:#f3e5f5; padding:10px; border-radius:8px;">
+      <div style="flex:1 1 150px; background:#ffd54f; padding:10px; border-radius:5px;">Labrador</div>
+      <div style="flex:1 1 150px; background:#ff8a65; padding:10px; border-radius:5px;">Golden Retriever</div>
+      <div style="flex:1 1 150px; background:#81c784; padding:10px; border-radius:5px;">Chihuahua</div>
+      <div style="flex:1 1 150px; background:#64b5f6; padding:10px; border-radius:5px;">Pastor Alemán</div>
+      <div style="flex:1 1 150px; background:#ba68c8; padding:10px; border-radius:5px;">Bulldog</div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ========================== -->
+<!-- RESPONSIVE DESIGN -->
+<!-- ========================== -->
+
+<section id="bloques-multimedia">
+  <h2>Responsive: Bloques y Multimedia Flexible</h2>
+  <div class="example" style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center;">
+    <!-- Chihuahua -->
+    <div style="flex:1 1 200px; background:#ffe0b2; padding:10px; border-radius:5px;">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Blubble_Head_English_Chihuahua_-_Warhol.jpg/960px-Blubble_Head_English_Chihuahua_-_Warhol.jpg" 
+           style="width:100%; height:auto; border-radius:5px;" alt="Chihuahua">
+      <p>Chihuahua 🐕 pequeño y adaptable a espacios reducidos.</p>
+    </div>
+    
+    <!-- Dachshund -->
+    <div style="flex:1 1 200px; background:#b2dfdb; padding:10px; border-radius:5px;">
+      <img src="https://www.petco.com.mx/medias/perro3.webp?context=bWFzdGVyfHJvb3R8MTE2MTQwfGFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbXxhREUzTDJobVl5OHhNVEV3TnpJME1qUTBNamM0TWk5d1pYSnliek11ZDJWaWNBfDg2MTU4MmY3ZmVkNWZjY2E2Y2NmMjA0NjY1NThiZDg3M2FmYjhlNDkzNWM4OWI0ZjM0OThhZjc2MTQwN2E0NmM" 
+           style="width:100%; height:auto; border-radius:5px;" alt="Dachshund">
+      <p>Dachshund 🐶 ideal para familias que buscan un perro activo.</p>
+    </div>
+    
+    <!-- Golden Retriever -->
+    <div style="flex:1 1 200px; background:#f48fb1; padding:10px; border-radius:5px;">
+      <img src="data:image/jpeg;base64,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" 
+           style="width:100%; height:auto; border-radius:5px;" alt="Golden Retriever">
+      <p>Golden Retriever 🐕 amigable, ideal para terapias y familias.</p>
+    </div>
+  </div>
+</section>
+
+<section id="srcset-sizes">
+  <h2>Responsive: Atributos SRCSET y SIZES</h2>
+  <p>Permiten mostrar imágenes optimizadas según tamaño de pantalla.</p>
+  <div class="example">
+    <img 
+      src="https://www.patasencasa.com/sites/default/files/styles/article_detail_1200/public/2023-10/chihuahua%20mini_0.jpg.webp?itok=uOOJLy5F"
+      srcset="
+        https://www.patasencasa.com/sites/default/files/styles/article_detail_1200/public/2023-10/chihuahua%20mini_0.jpg.webp?itok=uOOJLy5F 200w,
+        https://www.patasencasa.com/sites/default/files/styles/article_detail_1200/public/2023-10/chihuahua%20mini_0.jpg.webp?itok=uOOJLy5F 400w,
+        https://www.patasencasa.com/sites/default/files/styles/article_detail_1200/public/2023-10/chihuahua%20mini_0.jpg.webp?itok=uOOJLy5F 800w"
+      sizes="(max-width: 600px) 100vw, 50vw"
+      alt="Chihuahua Responsive" 
+      style="width:100%; height:auto; border-radius:5px;"
+    >
+  </div>
+</section>
+
+<section id="picture-source-media">
+  <h2>Responsive: Picture, Source y Media</h2>
+  <p>Permite cambiar la imagen según condiciones de media query.</p>
+  <div class="example">
+    <picture>
+      <!-- Imagen para pantallas pequeñas -->
+      <source media="(max-width: 600px)" 
+              srcset="https://images.ctfassets.net/denf86kkcx7r/1bQyr1jaJUQK0dtB5Nbeg0/c0bd1decb08a31d7c596dd7793592d9e/chihuahua_seguro_santevet1-44?fm=webp&w=236">
+
+      <!-- Imagen para pantallas medianas y grandes -->
+      <source media="(min-width: 601px)" 
+              srcset="https://images.ctfassets.net/denf86kkcx7r/1bQyr1jaJUQK0dtB5Nbeg0/c0bd1decb08a31d7c596dd7793592d9e/chihuahua_seguro_santevet1-44?fm=webp&w=612">
+
+      <!-- Imagen por defecto -->
+      <img src="https://images.ctfassets.net/denf86kkcx7r/1bQyr1jaJUQK0dtB5Nbeg0/c0bd1decb08a31d7c596dd7793592d9e/chihuahua_seguro_santevet1-44?fm=webp&w=612" 
+           alt="Chihuahua Picture" 
+           style="width:100%; height:auto; border-radius:5px;">
+    </picture>
+  </div>
+</section>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raza Chihuahua - Ejercicios Responsive</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fef6f0;
+      color: #333;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #b35d1b;
+    }
+
+    section {
+      padding: 20px;
+      margin: 10px auto;
+      max-width: 900px;
+      background: #fff8f0;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .example {
+      margin-top: 15px;
+      padding: 10px;
+      border: 1px dashed #b35d1b;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .media-dog {
+      padding: 10px;
+      border-radius: 5px;
+      font-size: 1.2rem;
+      transition: background 0.3s;
+    }
+
+    /* Media Queries */
+    @media (max-width: 600px) {
+      .media-dog {
+        background: #fde3d6;
+        color: #a33c00;
+      }
+    }
+
+    @media (min-width: 601px) {
+      .media-dog {
+        background: #ffe0b2;
+        color: #b35d1b;
+      }
+    }
+
+    /* Grid */
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      grid-gap: 15px;
+    }
+
+    .grid-item {
+      background: #ffdcb5;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+    }
+
+    .grid-item img {
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    /* Grid areas example */
+    .grid-layout {
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+      grid-gap: 10px;
+    }
+
+    .header { grid-area: header; background: #f7b58d; padding: 15px; }
+    .sidebar { grid-area: sidebar; background: #ffdcb5; padding: 15px; }
+    .main { grid-area: main; background: #ffe0b2; padding: 15px; }
+    .footer { grid-area: footer; background: #f7b58d; padding: 15px; }
+  </style>
+</head>
+<body>
+
+  <h1>🐕 Raza Chihuahua - Ejercicios HTML & CSS</h1>
+
+  <!-- SRCSET y SIZES -->
+  <section id="srcset-sizes">
+    <h2>Responsive: Atributos SRCSET y SIZES</h2>
+    <p>Permite mostrar imágenes optimizadas según tamaño de pantalla:</p>
+    <div class="example">
+      <img 
+        src="https://www.patasencasa.com/sites/default/files/styles/article_detail_1200/public/2023-10/chihuahua%20mini_0.jpg.webp?itok=uOOJLy5F"
+        srcset="https://www.patasencasa.com/sites/default/files/styles/article_detail_1200/public/2023-10/chihuahua%20mini_0.jpg.webp?itok=uOOJLy5F 200w,
+                https://www.patasencasa.com/sites/default/files/styles/article_detail_1200/public/2023-10/chihuahua%20mini_0.jpg.webp?itok=uOOJLy5F 400w,
+                https://www.patasencasa.com/sites/default/files/styles/article_detail_1200/public/2023-10/chihuahua%20mini_0.jpg.webp?itok=uOOJLy5F 800w"
+        sizes="(max-width: 600px) 100vw, 50vw"
+        alt="Chihuahua Responsive">
+    </div>
+  </section>
+
+  <!-- Media Queries -->
+  <section id="media-queries">
+    <h2>Responsive: Media Queries</h2>
+    <p>Cambia de estilo según ancho de pantalla:</p>
+    <div class="example">
+      <p class="media-dog">🐶 Soy un Chihuahua que cambia de color según el tamaño de la pantalla</p>
+    </div>
+  </section>
+
+  <!-- Picture, Source y Media -->
+  <section id="picture-source-media">
+    <h2>Responsive: Picture, Source y Media</h2>
+    <p>Cambia la imagen según condiciones de media query:</p>
+    <div class="example">
+      <picture>
+        <source media="(max-width: 600px)" srcset="https://images.ctfassets.net/denf86kkcx7r/1bQyr1jaJUQK0dtB5Nbeg0/c0bd1decb08a31d7c596dd7793592d9e/chihuahua_seguro_santevet1-44?fm=webp&w=612">
+        <source media="(min-width: 601px)" srcset="https://media.gettyimages.com/id/1503792970/es/foto/portrait-of-chihuahua-dog-sticking-out-tongue.jpg?s=612x612&w=gi&k=20&c=kKnrxJqP26l3F3Os_dlVFnNKKy-bjIm3LnTbKS7yBK4=">
+        <img src="https://media.gettyimages.com/id/1503792970/es/foto/portrait-of-chihuahua-dog-sticking-out-tongue.jpg?s=612x612&w=gi&k=20&c=kKnrxJqP26l3F3Os_dlVFnNKKy-bjIm3LnTbKS7yBK4=" alt="Chihuahua Picture">
+      </picture>
+    </div>
+  </section>
+
+  <!-- CSS GRID Básico -->
+  <section id="css-grid">
+    <h2>CSS GRID - Ejemplo de Galería de Perros</h2>
+    <div class="grid-container">
+      <div class="grid-item"><img src="https://www.patasencasa.com/sites/default/files/styles/article_detail_1200/public/2023-10/chihuahua%20mini_0.jpg.webp?itok=uOOJLy5F" alt="Chihuahua 1"><p>Chihuahua 1</p></div>
+      <div class="grid-item"><img src="https://media.gettyimages.com/id/1503792970/es/foto/portrait-of-chihuahua-dog-sticking-out-tongue.jpg?s=612x612&w=gi&k=20&c=kKnrxJqP26l3F3Os_dlVFnNKKy-bjIm3LnTbKS7yBK4=" alt="Chihuahua 2"><p>Chihuahua 2</p></div>
+      <div class="grid-item"><img src="https://www.bonza.dog/wp-content/uploads/Chihuahua-Dog-Health-Issues-Comprehensive-Guide-to-Common-Problems.webp" alt="Chihuahua 3"><p>Chihuahua 3</p></div>
+      <div class="grid-item"><img src="https://i.pinimg.com/236x/4a/3f/01/4a3f019d1506fa7b7073bb30864fc9bc.jpg" alt="Chihuahua 4"><p>Chihuahua 4</p></div>
+    </div>
+  </section>
+
+  <!-- CSS GRID con Áreas -->
+  <section id="grid-areas">
+    <h2>CSS GRID - Layout con Áreas</h2>
+    <div class="grid-layout">
+      <div class="header">Header - Chihuahua</div>
+      <div class="sidebar">Sidebar - Info</div>
+      <div class="main">Main - Galería</div>
+      <div class="footer">Footer - Contacto</div>
+    </div>
+  </section>
+
+</body>
+</html>
+
+
+<section id="media-queries">
+  <h2>Responsive: Media Queries</h2>
+  <p>Ejemplo de cambios de estilo según ancho de pantalla:</p>
+  <div class="example media-dog-container" style="padding:10px; border:1px solid #ccc; border-radius:5px; text-align:center; color:white;">
+    <p class="media-dog">🐕 Soy un perro que cambia de color según el tamaño de la pantalla</p>
+  </div>
+</section>
+
+<style>
+  .media-dog-container {
+    background-image: url('https://media.gettyimages.com/id/1503792970/es/foto/portrait-of-chihuahua-dog-sticking-out-tongue.jpg?s=612x612&w=gi&k=20&c=kKnrxJqP26l3F3Os_dlVFnNKKy-bjIm3LnTbKS7yBK4=');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  /* Media Queries */
+  @media (max-width: 600px) {
+    .media-dog-container {
+      background-color: rgba(255, 0, 0, 0.4); /* rojo semi-transparente en pantallas pequeñas */
+    }
+    .media-dog {
+      font-size: 14px;
+    }
+  }
+
+  @media (min-width: 601px) and (max-width: 1024px) {
+    .media-dog-container {
+      background-color: rgba(0, 0, 255, 0.3); /* azul semi-transparente en pantallas medianas */
+    }
+    .media-dog {
+      font-size: 18px;
+    }
+  }
+
+  @media (min-width: 1025px) {
+    .media-dog-container {
+      background-color: rgba(0, 128, 0, 0.3); /* verde semi-transparente en pantallas grandes */
+    }
+    .media-dog {
+      font-size: 22px;
+    }
+  }
+</style>
+
+
+<section id="holy-grail">
+  <h2>Ejercicio: Holy Grail con Flexbox</h2>
+  <p>Layout clásico con header, sidebar, main content y footer usando Flexbox y perros como contenido.</p>
+  <div style="display:flex; flex-wrap:wrap; background:#e1bee7; padding:10px; border-radius:8px;">
+    <header style="flex:1 1 100%; background:#ffd54f; padding:10px; border-radius:5px;">Header 🐶</header>
+    <aside style="flex:1 1 200px; background:#ff8a65; padding:10px; border-radius:5px;">Sidebar 🐕</aside>
+    <main style="flex:3 1 400px; background:#81c784; padding:10px; border-radius:5px;">Contenido principal con imágenes de perros 🐾</main>
+    <footer style="flex:1 1 100%; background:#64b5f6; padding:10px; border-radius:5px;">Footer 🐶</footer>
+  </div>
+</section>
+
+<section id="mobile-first">
+  <h2>Responsive: Mobile First</h2>
+  <p>Estilos base para móvil, luego se agregan mejoras para pantallas grandes.</p>
+  <div class="example" style="padding:10px; border:1px solid #ccc; border-radius:5px;">
+    <p class="mobile-dog">🐕 Diseño pensado primero para móviles</p>
+  </div>
+</section>
+
+<section id="feature-queries">
+  <h2>Responsive: Feature Queries</h2>
+  <p>Permiten aplicar estilos solo si el navegador soporta ciertas características.</p>
+  <div class="example" style="padding:10px; border:1px solid #ccc; border-radius:5px;">
+    <p class="feature-dog">🐶 Este perro se muestra bonito si CSS Grid está soportado</p>
+  </div>
+</section>
+
+<section id="container-queries">
+  <h2>Responsive: Container Queries</h2>
+  <p>Permite cambiar estilos según el tamaño del contenedor, útil para tarjetas de perros:</p>
+  <div class="example" style="display:flex; flex-wrap:wrap; gap:10px;">
+    <div class="container-dog" style="flex:1 1 200px; border:1px solid #ccc; padding:10px; border-radius:5px;">
+      <p>🐕 Chihuahua - Se ajusta al tamaño del contenedor</p>
+    </div>
+    <div class="container-dog" style="flex:1 1 200px; border:1px solid #ccc; padding:10px; border-radius:5px;">
+      <p>🐶 Golden Retriever - Se ajusta al tamaño del contenedor</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Media Queries para sección de ejemplo */
+  @media (max-width: 600px) {
+    .media-dog { color: blue; font-weight:bold; }
+    .mobile-dog { color: green; }
+  }
+  @media (min-width: 601px) {
+    .media-dog { color: red; font-style:italic; }
+    .mobile-dog { color: purple; }
+  }
+
+  /* Feature Query ejemplo */
+  @supports (display: grid) {
+    .feature-dog { background:#ffeb3b; padding:5px; border-radius:3px; }
+  }
+
+  /* Container Query simple */
+  @container (min-width: 300px) {
+    .container-dog { background:#ffe0b2; }
+  }
+</style>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animaciones Perros</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f9;
+      color: #111;
+    }
+    section { padding: 20px; margin: 10px auto; max-width: 900px; border: 1px solid #ccc; border-radius: 8px; background: #fff; }
+    h2 { color: #333; }
+    .example { margin-top: 10px; padding: 10px; border: 1px dashed #aaa; border-radius: 5px; text-align: center; }
+
+    /* Animaciones básicas */
+    .animated-dog {
+      width: 150px;
+      margin: 10px auto;
+      animation: bounce 2s infinite;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    /* Typewriter */
+    .typewriter {
+      font-family: monospace;
+      overflow: hidden;
+      border-right: .15em solid #333;
+      white-space: nowrap;
+      animation: typing 3s steps(20) 1, blink 0.75s step-end infinite;
+      display: inline-block;
+      margin-top: 10px;
+    }
+    @keyframes typing { from { width: 0; } to { width: 100%; } }
+    @keyframes blink { 50% { border-color: transparent; } }
+
+    /* Botones animados */
+    .dog-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 5px;
+      background: #ffcc00;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .dog-btn:hover {
+      background: #ff9900;
+      transform: scale(1.1);
+    }
+
+    /* Animaciones scroll */
+    .scroll-dog {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 1s ease-out;
+    }
+    .scroll-dog.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Rango de animaciones */
+    .range-dog {
+      width: 150px;
+      transition: transform 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Animaciones básicas -->
+  <section id="basic-animation">
+  <h2>Animaciones Básicas</h2>
+  <p>Mini-ejercicio: Perro saltando 🐶</p>
+
+  <div class="example">
+    <!-- Labrador con animación -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Labrador_retriever_portrait.jpg/320px-Labrador_retriever_portrait.jpg" 
+         class="animated-dog" 
+         alt="">
+
+    <!-- Chihuahua en GIF -->
+    <img src="https://img1.picmix.com/output/stamp/normal/5/7/6/8/1868675_c7182.gif" 
+         class="gif-dog" 
+         alt="Chihuahua GIF animado">
+  </div>
+</section>
+
+<style>
+.example {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.animated-dog {
+  width: 150px;
+  animation: jump 1s infinite alternate ease-in-out;
+  border-radius: 10px;
+}
+
+.gif-dog {
+  width: 150px;
+  border-radius: 10px;
+}
+
+@keyframes jump {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-30px);
+  }
+}
+</style>
+
+
+ <!-- Botones animados y Typewriter -->
+<section id="buttons-typewriter">
+  <h2>Botones Animados y Efecto Typewriter</h2>
+  <p>Mini-ejercicio: Escribe cualquier raza de perro y verá el efecto typewriter</p>
+  
+  <div class="example" style="display:flex; flex-direction:column; gap:15px; align-items:flex-start;">
+    
+    <!-- Input para escribir la raza -->
+    <input type="text" id="dogRazaInput" placeholder="Escribe la raza aquí" style="padding:8px 12px; font-size:1em; border-radius:5px; border:1px solid #ccc; width:250px;">
+    
+    <!-- Texto con efecto typewriter -->
+    <p id="dogRaza" class="typewriter" style="font-size:1.5em; margin:0;"></p>
+    
+    <!-- Botones animados -->
+    <div>
+      <button class="dog-btn" style="padding:10px 20px; margin-right:10px; border-radius:5px; border:none; background:#ffcc00; cursor:pointer; transition:0.3s;">¡Quiero jugar!</button>
+      <button class="dog-btn" style="padding:10px 20px; border-radius:5px; border:none; background:#ff9900; cursor:pointer; transition:0.3s;">¡Vamos a pasear!</button>
+    </div>
+    
+  </div>
+</section>
+
+<style>
+/* Efecto Typewriter */
+.typewriter {
+  overflow: hidden; 
+  border-right: .15em solid #333;
+  white-space: nowrap;
+}
+
+/* Animación typing será aplicada dinámicamente */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: black }
+}
+
+/* Botones animados */
+.dog-btn:hover {
+  transform: scale(1.1);
+  background: #ffdd66;
+}
+</style>
+
+<script>
+// Función para escribir letra por letra el texto del input
+const input = document.getElementById('dogRazaInput');
+const output = document.getElementById('dogRaza');
+
+input.addEventListener('input', () => {
+  const text = input.value;
+  output.style.width = '0ch';
+  output.style.animation = 'none';
+  
+  // Forzar reinicio de animación
+  void output.offsetWidth;
+  
+  output.textContent = text;
+  output.style.animation = `typing ${text.length*0.15}s steps(${text.length}, end), blink-caret 0.75s step-end infinite`;
+});
+
+// Generar keyframes dinámicamente según la longitud
+function createTypingKeyframes(length) {
+  const styleSheet = document.styleSheets[0];
+  const keyframes = `@keyframes typing { from { width:0 } to { width:${length}ch } }`;
+  styleSheet.insertRule(keyframes, styleSheet.cssRules.length);
+}
+</script>
+
+
+
+
+
+ <!-- Animaciones basadas en Scroll -->
+<section id="scroll-animations">
+  <h2>Animaciones basadas en Scroll</h2>
+  <p>Mini-ejercicio: Perros aparecen al hacer scroll</p>
+  <div class="example">
+    <img src="https://media.tenor.com/c_8xvlcnF-4AAAAM/dog-baby.gif" class="scroll-dog" alt="Perrito bebé">
+    <img src="https://media.tenor.com/bMtb6XyDtd4AAAAM/run-forest-lol.gif" class="scroll-dog" alt="Husky corriendo">
+    <img src="https://media.tenor.com/fi5OFMCehkMAAAAM/frenchie-yawn.gif" class="scroll-dog" alt="Frenchie bostezando">
+  </div>
+</section>
+
+<style>
+  .scroll-dog {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+    width: 150px;
+    margin: 10px;
+    border-radius: 5px;
+  }
+
+  .scroll-dog.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .example {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+</style>
+
+<script>
+  // Animación basada en scroll
+  const scrollDogs = document.querySelectorAll('.scroll-dog');
+
+  function handleScroll() {
+    const triggerBottom = window.innerHeight * 0.9;
+
+    scrollDogs.forEach(dog => {
+      const dogTop = dog.getBoundingClientRect().top;
+
+      if(dogTop < triggerBottom) {
+        dog.classList.add('visible');
+      } else {
+        dog.classList.remove('visible');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', handleScroll);
+  window.addEventListener('load', handleScroll);
+</script>
+
+ <section id="range-animation">
+  <h2>Animación con Rango</h2>
+  <p>Mini-ejercicio: Ajusta el tamaño del perro con el deslizador 🐾</p>
+  <div class="example" style="text-align:center;">
+    <!-- Imagen del perro -->
+    <img id="rangeDog" 
+         src="https://media.tenor.com/fi5OFMCehkMAAAAM/frenchie-yawn.gif" 
+         alt="Perro bostezando" 
+         style="width:150px; transition: transform 0.3s ease;">
+    
+    <!-- Control deslizante -->
+    <br><br>
+    <input type="range" id="dogRange" min="0" max="100" value="0">
+  </div>
+</section>
+
+<script>
+  // Animación con rango
+  const dogImg = document.getElementById('rangeDog');
+  const dogRange = document.getElementById('dogRange');
+
+  dogRange.addEventListener('input', () => {
+    const scale = 1 + dogRange.value / 100;
+    dogImg.style.transform = `scale(${scale})`;
+  });
+</script>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini-ejercicios CSS Avanzado - Perros</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f4f4f9;
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 50px;
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background: #fff;
+    }
+    .example {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    /* 1. Filter */
+    .filter-dog {
+      filter: blur(2px) brightness(1.2) contrast(1.1);
+      border-radius: 10px;
+    }
+
+    /* 2. Transform */
+    .transform-dog {
+      transform: rotate(15deg) scale(1.1);
+      transition: transform 0.3s ease;
+    }
+    .transform-dog:hover {
+      transform: rotate(-15deg) scale(1.2);
+    }
+
+    /* 3. Clamp */
+    .clamp-text {
+      font-size: clamp(14px, 2vw, 24px);
+    }
+
+    /* 4. Variables */
+    :root {
+      --dog-color: #FFD700;
+      --dog-bg: #FFE4B5;
+    }
+    .variable-dog {
+      color: var(--dog-color);
+      background-color: var(--dog-bg);
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    /* 5. Calc */
+    .calc-dog {
+      width: calc(50% - 20px);
+      margin: 10px auto;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+    }
+
+    /* 6. Scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* 7. Initial Letter */
+    .initial-letter p::first-letter {
+      font-size: 3em;
+      color: brown;
+    }
+
+    /* 8. Viewport */
+    .viewport-dog {
+      width: 30vw;
+      height: auto;
+    }
+
+    /* 9. Fit-content */
+    .fit-content-dog {
+      width: fit-content;
+      padding: 10px;
+      border: 1px solid #ccc;
+      margin: 0 auto;
+      border-radius: 5px;
+      background-color: #f0f0f0;
+    }
+
+    /* 10. Color Mix */
+    .color-mix-dog {
+      width: 200px;
+      height: 100px;
+      margin: 0 auto;
+      border-radius: 10px;
+      background-color: color-mix(in srgb, yellow 50%, brown 50%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Mini-ejercicios CSS Avanzado - Perros</h1>
+<!-- 1. Filter -->
+<section id="filter">
+  <h2>Filter</h2>
+  <p>Mini-ejercicio: Ajusta el brillo y desenfoque del perro 🐶</p>
+  <div class="example" style="text-align:center;">
+    <img id="filterDog" src="https://media.tenor.com/K3jT73UVZhEAAAAM/dog-spinning.gif" 
+         alt="Perro girando" style="width:200px; transition: all 0.3s ease;">
+    <br><br>
+    <label>Brillo: <span id="brightnessVal">1</span></label>
+    <input type="range" id="brightness" min="0" max="2" step="0.1" value="1">
+    <br><br>
+    <label>Desenfoque: <span id="blurVal">0</span>px</label>
+    <input type="range" id="blur" min="0" max="10" step="0.5" value="0">
+  </div>
+</section>
+
+<script>
+  const dog = document.getElementById('filterDog');
+  const brightness = document.getElementById('brightness');
+  const blur = document.getElementById('blur');
+  const brightnessVal = document.getElementById('brightnessVal');
+  const blurVal = document.getElementById('blurVal');
+
+  function updateFilter() {
+    dog.style.filter = `brightness(${brightness.value}) blur(${blur.value}px)`;
+    brightnessVal.textContent = brightness.value;
+    blurVal.textContent = blur.value;
+  }
+
+  brightness.addEventListener('input', updateFilter);
+  blur.addEventListener('input', updateFilter);
+</script>
+
+  
+<!-- 2. Transform -->
+<section id="transform">
+  <h2>Transform</h2>
+  <p>Mini-ejercicio: Perro rotando al pasar el mouse 🐾</p>
+  <div class="example" style="text-align:center;">
+    <img src="https://i.gifer.com/origin/f6/f60de0e1ef4ea522653aaacbbb18c5c8_w200.gif" 
+         alt="Labrador divertido" 
+         class="transform-dog" 
+         style="width:200px; transition: transform 0.5s;">
+  </div>
+</section>
+
+<style>
+  .transform-dog:hover {
+    transform: rotate(360deg) scale(1.2);
+  }
+</style>
+
+  
+<!-- 3. Clamp -->
+<section id="clamp">
+  <h2>Clamp</h2>
+  <p class="clamp-text" style="
+      font-size: clamp(16px, 4vw, 36px); 
+      font-weight: bold; 
+      text-align:center;">
+    Mini-ejercicio: Texto que cambia tamaño según la pantalla - Beagle 🐶
+  </p>
+</section>
+
+
+  <!-- 4. Variables -->
+  <section id="variables">
+    <h2>Variables (custom properties)</h2>
+    <p class="variable-dog">Mini-ejercicio: Texto usando variables CSS - Golden Retriever</p>
+  </section>
+
+  <!-- 5. Calc -->
+  <section id="calc">
+    <h2>Calc</h2>
+    <p>Mini-ejercicio: Caja de perro usando cálculo dinámico de ancho</p>
+    <div class="example calc-dog">
+      <img src="https://media.tenor.com/fi5OFMCehkMAAAAM/frenchie-yawn.gif" alt="French Bulldog" style="width:100%; border-radius:10px;">
+    </div>
+  </section>
+
+  <!-- 6. Scroll -->
+  <section id="scroll">
+    <h2>Scroll Properties</h2>
+    <p>Mini-ejercicio: Scroll suave hacia este texto</p>
+    <div class="example">
+      <p>🐕 ¡Mira cómo llegaste suavemente hasta aquí!</p>
+    </div>
+  </section>
+
+<!-- 7. Initial Letter -->
+<section id="initial-letter">
+  <h2>Initial Letter</h2>
+  <div class="example">
+    <p style="font-size:24px; line-height:1.5;">
+      <span style="
+          font-size:60px; 
+          font-weight:bold; 
+          color:#1e90ff; 
+          float:left; 
+          line-height:1; 
+          margin-right:5px;">
+        H
+      </span>
+      usky Siberiano
+    </p>
+  </div>
+</section>
+
+
+
+  <!-- 8. Viewport -->
+<section id="viewport">
+  <h2>Viewport Units</h2>
+  <p>Mini-ejercicio: Imagen que cambia tamaño según el viewport</p>
+  <div class="example" style="text-align:center;">
+    <img 
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLjGulKQztrNQHSsA6huXF_Ba-2VZYAjA7Pg&s" 
+      alt="Beagle"
+      style="
+        width: 20vw; 
+        height: auto; 
+        max-width: 300px; 
+        border-radius: 10px;
+        transition: width 0.3s ease;">
+  </div>
+</section>
+
+
+  <!-- 9. Fit-content -->
+<section id="fit-content">
+  <h2>Fit-content</h2>
+  <p>Mini-ejercicio: Caja ajustada al contenido 🐾</p>
+  <div class="fit-content-dog" style="
+      width: fit-content;
+      padding: 10px 15px;
+      background-color: #ffe4b5;
+      border: 2px solid #ff8c00;
+      border-radius: 8px;
+      font-weight: bold;
+      font-family: sans-serif;
+      margin: 10px 0;
+  ">
+    Chihuahua Mini
+  </div>
+</section>
+
+
+ <!-- 10. Color Mix -->
+<section id="color-mix">
+  <h2>Color Mix</h2>
+  <p>Mini-ejercicio: Caja con colores mezclados inspirada en pelaje 🐾</p>
+  <div class="color-mix-dog" style="
+      width: fit-content;
+      padding: 15px 20px;
+      background-color: color-mix(in srgb, #f5deb3 50%, #a0522d 50%);
+      border: 2px solid #8b4513;
+      border-radius: 10px;
+      font-weight: bold;
+      font-family: sans-serif;
+      color: #fff;
+      margin: 10px 0;
+  ">
+    Pelaje de Golden y Husky
+  </div>
+</section>
+
+
+<section id="chatbox">
+  <h2>Chatbox</h2>
+  <p>Mini-ejercicio: Chatea con tu perro virtual 🐕</p>
+  <div class="example">
+    <div id="chat-container">
+      <div id="messages"></div>
+      <input type="text" id="chatInput" placeholder="Escribe algo sobre perros...">
+      <button id="sendBtn">Enviar</button>
+    </div>
+  </div>
+</section>
+
+<style>
+  #chat-container {
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    width: 300px;
+    padding: 10px;
+    background: #fefefe;
+  }
+
+  #messages {
+    height: 150px;
+    overflow-y: auto;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 10px;
+  }
+
+  .message {
+    margin: 5px 0;
+    padding: 5px;
+    background: #e0f7fa;
+    border-radius: 3px;
+  }
+
+  #chatInput {
+    width: calc(100% - 60px);
+    padding: 5px;
+  }
+
+  #sendBtn {
+    padding: 5px 10px;
+  }
+</style>
+
+<script>
+  const messages = document.getElementById('messages');
+  const chatInput = document.getElementById('chatInput');
+  const sendBtn = document.getElementById('sendBtn');
+
+  sendBtn.addEventListener('click', () => {
+    if(chatInput.value.trim() !== '') {
+      // Mensaje del usuario
+      const userMsg = document.createElement('div');
+      userMsg.classList.add('message');
+      userMsg.textContent = chatInput.value;
+      messages.appendChild(userMsg);
+
+      // Respuesta automática
+      const botMsg = document.createElement('div');
+      botMsg.classList.add('message');
+      let text = chatInput.value.toLowerCase();
+
+      if(text.includes('husky')) {
+        botMsg.textContent = '¡Los huskys son muy juguetones! 🐕❄️';
+      } else if(text.includes('beagle')) {
+        botMsg.textContent = '¡Beagle alerta! Siempre olfateando algo 😄';
+      } else if(text.includes('chihuahua')) {
+        botMsg.textContent = '¡Chihuahuas valientes y pequeños! 🐶';
+      } else {
+        botMsg.textContent = '¡Guau! 🐾';
+      }
+
+      messages.appendChild(botMsg);
+
+      chatInput.value = '';
+      messages.scrollTop = messages.scrollHeight;
+    }
+  });
+
+  chatInput.addEventListener('keypress', (e) => {
+    if(e.key === 'Enter') sendBtn.click();
+  });
+</script>
+
+
+<section id="flip-card">
+  <h2>Flip Card</h2>
+  <p>Mini-ejercicio: Mira al perro y su descripción 🐾</p>
+  <div class="example flip-card-container">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Labrador_Retriever_%281210559%29.jpg/1200px-Labrador_Retriever_%281210559%29.jpg" alt="Labrador">
+      </div>
+      <div class="flip-card-back">
+        <h3>Labrador Retriever</h3>
+        <p>Perro amistoso, inteligente y gran compañero de familia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .flip-card-container {
+    background-color: transparent;
+    width: 200px;
+    height: 250px;
+    perspective: 1000px;
+    margin: 20px auto;
+  }
+
+  .flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+  }
+
+  .flip-card-container:hover .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+
+  .flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .flip-card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .flip-card-back {
+    background-color: #f0c987;
+    color: black;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+  }
+</style>
+
+<section id="accordion-menu">
+  <h2>Menú Acordeón</h2>
+  <p>Mini-ejercicio: Información de razas desplegable 🐾</p>
+  
+  <div class="accordion-container">
+    <!-- Husky -->
+    <button class="accordion">Husky Siberiano</button>
+    <div class="panel">
+      <p>Perro enérgico, juguetón y muy amigable ❄️</p>
+    </div>
+
+    <!-- Beagle -->
+    <button class="accordion">Beagle</button>
+    <div class="panel">
+      <p>Perro curioso y activo, gran olfateador 🐶</p>
+    </div>
+
+    <!-- Pomerania -->
+    <button class="accordion">Pomerania</button>
+    <div class="panel">
+      <p>Pequeño, peludo y con mucha personalidad ✨</p>
+    </div>
+
+    <!-- Chihuahua -->
+    <button class="accordion">Chihuahua Mini</button>
+    <div class="panel">
+      <p>Valiente y adorable, ideal para apartamentos 🏠</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .accordion-container {
+    width: 300px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+  }
+
+  .accordion {
+    background-color: #f4f4f9;
+    color: #111;
+    cursor: pointer;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    outline: none;
+    transition: background-color 0.3s;
+    text-align: left;
+    font-weight: bold;
+  }
+
+  .accordion:hover {
+    background-color: #e0f7fa;
+  }
+
+  .panel {
+    padding: 0 12px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+  }
+</style>
+
+<script>
+  const acc = document.querySelectorAll('.accordion');
+  acc.forEach(button => {
+    button.addEventListener('click', () => {
+      // Alternar panel abierto
+      button.classList.toggle('active');
+      const panel = button.nextElementSibling;
+      if(panel.style.maxHeight){
+        panel.style.maxHeight = null;
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + "px";
+      }
+    });
+  });
+</script>
